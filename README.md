@@ -86,14 +86,13 @@ Example request body:
 
 ```json
 {
-  "roomTypeCode": "STANDARD",
   "checkIn": "2027-01-10",
   "checkOut": "2027-01-12",
-  "guests": 2,
-  "guest": {
-    "name": "John Smith",
-    "email": "john@example.com"
-  }
+  "roomType": "STANDARD",
+  "adults": 2,
+  "children": 0,
+  "guestName": "John Smith",
+  "guestEmail": "john@example.com"
 }
 ```
 
@@ -202,7 +201,6 @@ src/
 data/           # Local SQLite database (not committed)
 .env            # Local environment variables (not committed)
 .env.example    # Environment variable template
-```
 
 ## License
 
